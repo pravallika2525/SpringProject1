@@ -1,0 +1,24 @@
+button{
+   
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+     font-size:18px;
+   font-weight: 400;
+   padding: 0px 17px 0px 17px;
+}
+nav{
+     background-color: #F6DA6F; 
+    }
+  .nav-link{
+    font-size: 20px;
+   font-weight: 600;
+   margin-right:50px ;
+  }
+.navbar-brand{
+    font-weight: 600;
+    margin-left: 410px;
+}
+#navbarNavAltMarkup{
+    margin-right: 400px;
+}

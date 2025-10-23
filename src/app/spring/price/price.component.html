@@ -1,0 +1,55 @@
+<div class="cont" *ngIf="price">
+    <div class="pric">
+    <h2>{{price.h21}}</h2><br>
+    <p [innerHTML]="price.p1" class="p"></p>
+    </div>
+
+    <div class="split">
+        <div class="left">
+            <br>
+            <br>
+            <h3>{{price.h22}}</h3>
+            <p class="p2">{{price.p2}}</p>
+            <br>
+            <div class="pro">
+                <h4>{{price.pro}}</h4>
+               <p [innerHTML]="price.p31"></p>
+            </div><hr>
+             <div class="app">
+                <h4>{{price.app}}</h4>
+                <p [innerHTML]="price.p31"></p>
+            </div><hr>
+             <div class="web">
+                <h4>{{price.web}}</h4>
+              <p [innerHTML]="price.p31"></p>
+            </div><hr>
+             <div class="inter">
+                <h4>{{price.inter}}</h4>
+                <p [innerHTML]="price.p31"></p>
+            </div><hr>
+        </div>
+
+          <div class="right">
+            <br>
+            <br>
+            <h3>{{price.h22}}</h3>
+            <p class="p2">{{price.p2}}</p><br>
+            <div class="pro">
+                <h4>{{price.pro}}</h4>
+               <p [innerHTML]="price.p32"></p>
+            </div><hr>
+             <div class="app">
+                <h4>{{price.app}}</h4>
+                <p [innerHTML]="price.p32"></p>
+            </div><hr>
+             <div class="web">
+                <h4>{{price.web}}</h4>
+              <p [innerHTML]="price.p32"></p>
+            </div><hr>
+             <div class="inter">
+                <h4>{{price.inter}}</h4>
+                <p [innerHTML]="price.p32"></p>
+            </div><hr>
+        </div>
+    </div>
+</div>

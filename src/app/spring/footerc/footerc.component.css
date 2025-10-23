@@ -1,0 +1,27 @@
+.main{
+    display: flex;
+    justify-content: space-evenly;
+}
+button{
+   
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+     font-size:16px;
+   font-weight: 400;
+   padding: 6px 20px 7px 20px;
+}
+.title{
+    text-align: center;
+}
+h2{
+    font-size: 46px;
+    font-weight: bolder;
+}
+p{
+    font-size: 20px;
+}
+.head{
+    font-size: 20px;
+    font-weight: 700; 
+}

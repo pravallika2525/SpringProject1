@@ -1,0 +1,32 @@
+<div class="body">
+  <div class="container" *ngIf="footer">
+    <br><br><br><br>
+    <div class="title">
+    <h2 [innerHTML]="footer.h2"></h2>
+    <br><br>
+    <button>{{ footer.button }}</button>
+    <br><br><br><br><br>
+  </div>
+  </div>
+
+  <div class="main">
+    <div class="product">
+        <p class="head">Product</p>
+<p [innerHTML]="footer.products"></p>
+    </div>
+    <div class="solution">
+        <p class="head"> Solution</p>
+<p [innerHTML]="footer.solution"></p>
+    </div>
+    <div class="company">
+        <p class="head">Company</p>
+<p [innerHTML]="footer.company"></p>
+    </div>
+    <div class="link">
+        <p class="head">Links</p>
+<p [innerHTML]="footer.links"></p>
+    </div>
+  </div>
+  <br><br><br>
+  <br>
+</div>

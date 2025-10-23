@@ -1,0 +1,39 @@
+<div class="body">
+<div class="container" *ngIf="herosec">
+  <div class="herobody-1">
+    <div class="heroleft">
+      <h1 [innerHTML]="herosec.h1"></h1>
+      <p [innerHTML]="herosec.p1"></p>
+    
+    </div>
+
+    <div class="heroright">
+      <img src="assets\images\hero.png" alt="Logo">
+
+
+    </div>
+  </div>
+
+  <div class="herobody-2">
+    <div class="heroleft1">
+<p>{{herosec.email}}</p>
+<hr>
+<button>{{herosec.button}}</button>
+    </div>
+    <div class="heroright1">
+      <div class="card1">
+
+<h2>{{herosec.h21}}</h2>
+<p [innerHTML]="herosec.p2"></p>
+<p class="link">{{herosec.learn}}</p>
+      </div>
+      <div class="card2">
+
+<h2>{{herosec.h22}}</h2>
+<p [innerHTML]="herosec.p2"></p>
+<p class="link">{{herosec.learn}}</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>

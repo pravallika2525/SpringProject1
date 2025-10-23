@@ -1,0 +1,49 @@
+<div class="body">
+  <div class="container" *ngIf="faq">
+    <div class="title">
+        <br><br>
+      <h2>{{ faq.h2 }}</h2>
+      <br />
+      <p [innerHTML]="faq.p1"></p>
+      <br /><br />
+    </div>
+
+    <div class="main">
+      <div class="left">
+        <div class="i">
+          <p class="num">{{ faq.i1 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+        <hr />
+        <div class="i">
+          <p class="num">{{ faq.i2 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+        <hr />
+        <div class="i">
+          <p class="num">{{ faq.i3 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+      </div>
+      <div class="right">
+        <div class="i">
+          <p class="num">{{ faq.i4 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+        <hr />
+        <div class="i">
+          <p class="num">{{ faq.i5 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+        <hr />
+        <div class="i">
+          <p class="num">{{ faq.i6 }}</p>
+          <p>{{ faq.p2 }}</p>
+        </div>
+
+      </div>
+      
+    </div>
+    <br><br><br>
+  </div>
+</div>

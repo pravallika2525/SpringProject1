@@ -1,0 +1,46 @@
+.serv2-top{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 100px;
+}
+.serv2-bottom{
+   display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.body{
+    background-color:rgba(65, 151, 224, 0.11);
+   
+    
+}
+.sb-left{
+      margin-left: 10px;
+}
+
+.st-right{
+    margin-left: 30px;
+}
+.container{
+    padding: 130px 0px 130px 0px;
+}
+h2{
+    font-size: 40px;
+    font-weight: bolder;
+}
+button{
+      border: solid 2px #000000;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+     font-size:18px;
+   font-weight: 400;
+   padding: 10px 25px 10px 25px;
+}
+p{
+    font-size: 20px;
+    font-weight: 500;
+}
+.st-left{
+    margin-left: -50px;
+    margin-top: -10px;}
+    
